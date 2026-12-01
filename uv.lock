@@ -118,7 +118,7 @@ security = [
     { name = "filelock", marker = "python_full_version >= '3.11'", specifier = ">=4.2.1" },
     { name = "pip-audit", marker = "python_full_version >= '3.11'" },
 ]
-tooling = [{ name = "opcli", extras = ["cli"], marker = "python_full_version >= '3.12'", git = "https://github.com/canonical/charm-ci.git?tag=v1.0.0" }]
+tooling = [{ name = "opcli", extras = ["cli"], marker = "python_full_version >= '3.12'", git = "https://github.com/canonical/charm-ci.git?tag=v1.0.2" }]
 unit = [
     { name = "ops", extras = ["testing"], specifier = "~=3.9" },
     { name = "pytest" },
@@ -697,8 +697,8 @@ wheels = [
 
 [[package]]
 name = "opcli"
-version = "1.0.0"
-source = { git = "https://github.com/canonical/charm-ci.git?tag=v1.0.0#0eef5b8cbef3ee74907850f790cab64bcf0499e5" }
+version = "1.0.2"
+source = { git = "https://github.com/canonical/charm-ci.git?tag=v1.0.2#14b1cf49d48b9d5b96192d9bca2890c98b7295cf" }
 dependencies = [
     { name = "pydantic" },
     { name = "ruamel-yaml" },
