@@ -13,7 +13,7 @@ security = [
   "pip-audit ; python_version >= '3.11'",
   "filelock>=4.2.1 ; python_version >= '3.11'",
 ]
-unit = ["pytest", "ops[testing]~=3.9"]
+unit = ["pytest", "ops[testing]~=3.10"]
 coverage = ["coverage"]
 integration = ["pytest", "pytest-jubilant", "jubilant"]
 # opcli drives multi-arch builds and the spread integration harness. Kept
