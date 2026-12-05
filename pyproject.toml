@@ -56,7 +56,7 @@ select = [
   "A",   # flake8-builtins
   "ANN201", "ANN202",  # missing return type annotations
   "BLE001",  # blind except
-  "PGH003", "PGH004",  # blanket type-ignore and noqa
+  "PGH004",  # blanket noqa
   "PT017",   # assert on exception in except block
   "T201",    # print
   "TRY203",  # useless try-except
