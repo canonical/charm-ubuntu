@@ -54,7 +54,8 @@ select = [
   "RUF", # ruff-specific rules
   "UP",  # pyupgrade
   "A",   # flake8-builtins
-  "ANN201", "ANN202",  # missing return type annotations
+  "ANN201",  # missing return type (public function)
+  "ANN202",  # missing return type (private function)
   "BLE001",  # blind except
   "PGH004",  # blanket noqa
   "PT017",   # assert on exception in except block
