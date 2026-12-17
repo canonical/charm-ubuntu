@@ -9,9 +9,9 @@ lint = ["ruff", "pyright[nodejs]", "zizmor"]
 security = [
   # pip-audit only runs in CI on the runner's default Python (see
   # security.yaml), never on 3.10. Gating it lets the lock drop the 3.10-only
-  # filelock 3.x (filelock >= 4.2.1.
+  # filelock 3.x.
   "pip-audit ; python_version >= '3.11'",
-  "filelock>=4.2.1 ; python_version >= '3.11'",
+  "filelock>=4.3.0 ; python_version >= '3.11'",
 ]
 unit = ["pytest", "ops[testing]~=3.10"]
 coverage = ["coverage"]
