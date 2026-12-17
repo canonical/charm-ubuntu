@@ -115,7 +115,7 @@ lint = [
     { name = "zizmor" },
 ]
 security = [
-    { name = "filelock", marker = "python_full_version >= '3.11'", specifier = ">=4.2.1" },
+    { name = "filelock", marker = "python_full_version >= '3.11'", specifier = ">=4.3.0" },
     { name = "pip-audit", marker = "python_full_version >= '3.11'" },
 ]
 tooling = [{ name = "opcli", extras = ["cli"], marker = "python_full_version >= '3.12'", git = "https://github.com/canonical/charm-ci.git?tag=v1.0.2" }]
